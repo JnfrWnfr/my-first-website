@@ -13,3 +13,6 @@ This is my first website created using HTML and CSS as part of my Web Technology
 
 - ## Website Link
 - Live Website: https://jnfrwnfr.github.io/my-first-website/
+
+## Collaboration
+This project includes a GitHub collaboration practice using branches and pull requests.
