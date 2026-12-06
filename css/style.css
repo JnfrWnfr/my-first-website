@@ -45,3 +45,39 @@ footer p {
     margin: 0;
     font-size: 14px;
 }
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 24px;
+    text-align: left;
+}
+
+.contact-form label {
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.contact-form button {
+    margin-top: 8px;
+    padding: 12px;
+    border: 0;
+    border-radius: 8px;
+    color: white;
+    background: #4f46e5;
+    cursor: pointer;
+    font: inherit;
+}
+
+.contact-form button:hover {
+    background: #4338ca;
+}
