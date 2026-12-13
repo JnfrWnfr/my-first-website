@@ -15,4 +15,5 @@ This is my first website created using HTML and CSS as part of my Web Technology
 - Live Website: https://jnfrwnfr.github.io/my-first-website/
 
 ## Collaboration
-This project includes a GitHub collaboration practice using branches and pull requests.X
+This project includes a GitHub collaboration practice using branches and pull requests.
+Website successfully updated and published using GitHub Pages.
